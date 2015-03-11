@@ -9,7 +9,7 @@ Aplikacija razlikuje dvije vrste korisnika: neregistrovane i registrovane. Nereg
 ## Zahtjevi i specifikacija aplikacije po modulima
 
 **1. System module**
-   * Tipovi korisnika u aplikaciji su : registrovani i neregistrovani(gost) korisnici.
+   * Tipovi korisnika u aplikaciji su : registrovani i neregistrovani (gost) korisnici.
    * Kod registrovanih korisnika razlikujemo sljedeće dvije privilegije: standardni i administrator.
 
 **2. Registration & login module**
@@ -22,8 +22,9 @@ Aplikacija razlikuje dvije vrste korisnika: neregistrovane i registrovane. Nereg
 
 **3. User module**
    * Registrovani korisnik ima opciju pregleda svih recenzija koje je on napisao.
-   * Registrovanom korisniku se dodjeljuje ocjena sveukupne aktivnosti kao broj recenziranih ili ocijenjenih mjesta.
+   * Registrovanom korisniku se dodjeljuje ocjena sveukupne aktivnosti kao broj recenziranih mjesta.
    * Registrovani korisnik ima mogućnost izmjene emaila i šifre, dok korisničko ime ne može promijeniti.
+   * Registrovani korisnik može poslati zahtjev administratoru za dodavanje nove lokacije.
    
 **4. Admin module**
    * Administratorski dio sistema je zadužen za dodavanje novih lokacija.
@@ -31,8 +32,8 @@ Aplikacija razlikuje dvije vrste korisnika: neregistrovane i registrovane. Nereg
 
 **5. Places module**
    * Gost korisnik ima mogućnost čitanja recenzija i pregleda lokacija.
-   * Nakon što korisnik pristupi web aplikaciji i odabere grad, on ima mogućnost odabira podkategorije(npr. zabava, hrana). Odabirom neke podkategorije korisniku se izlistavaju mjesta koja istu nude. Mjesta se izlistavaju po određenom redoslijedu (od najbolje ocijenjenih do najlošije ocijenjenih). 
    * Prijavljeni korisnik ima mogućnost pregleda lokacija, čitanja recenzije, kao i pisanje recenzije za objekat.
+   * Nakon što korisnik pristupi web aplikaciji i odabere grad, on ima mogućnost odabira podkategorije(npr. zabava, hrana). Odabirom neke podkategorije korisniku se izlistavaju mjesta koja istu nude. Mjesta se izlistavaju po određenom redoslijedu (od najbolje ocijenjenih do najlošije ocijenjenih). 
 
 **6. Search module**
    * Svi korisnici imaju mogućnost pretrage lokacija.
