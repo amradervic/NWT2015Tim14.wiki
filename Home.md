@@ -12,4 +12,8 @@ Aplikacija razlikuje dvije vrste korisnika: neregistrovane i registrovane. Nereg
 
 ### Team members:
 
-[Nadina Kunalić](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20members/NadinaKunalic.jpg)
+* [Nadina Kunalić](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/NadinaKunalic.jpg)
+* [Melika Kiselica](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/MelikaKiselic.jpg)
+* [Amra Dervic](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/AmraDervic.jpg)
+* [Arnis Mustafic](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/ArnisMustafic.jpg)
+* [Admir Imamovic](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/AdmirImamovic.jpg)
