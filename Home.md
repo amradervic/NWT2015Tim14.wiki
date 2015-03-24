@@ -9,7 +9,7 @@ Aplikacija razlikuje dvije vrste korisnika: neregistrovane i registrovane. Nereg
 ### Dokumentacija
 
 * [Zahtjevi i specifikacija po modulima](https://github.com/amradervic/NWT2015Tim14/wiki/Project-Document)
-
+* [Service dokumentation](https://github.com/amradervic/NWT2015Tim14/wiki/Dokumentacija-Servisa)
 ### Team members:
 
 * [Nadina Kunalić](https://github.com/amradervic/NWT2015Tim14/blob/master/Team%20Members/NadinaKunalic.jpg)
