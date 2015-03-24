@@ -41,11 +41,3 @@ GET http://localhost/NWT2015Tim14/index.php/api/log/<id> prikaz logiranja sa zad
 DELETE http://localhost/NWT2015Tim14/index.php/api/log/<id> brisanje logiranja sa zadanim id-om
 
 ***
-#**OBJEKAT_HAS_KATEGORIJA**
-http://localhost/NWT2015Tim14/index.php/api/objekat_has_kategorija- URI
-POST http://localhost/NWT2015Tim14/index.php/api/objekat_has_kategorija dodavanje nove veze između objekta i kategorije potrebni parametri Objekat_idObjekat, Kategorija_idKategorija
-GET http://localhost/NWT2015Tim14/index.php/api/objekat_has_kategorija prikaz svih veza
-GET http://localhost/NWT2015Tim14/index.php/api/objekat_has_kategorija/<id> prikaz veza sa zadanim id-om
-DELETE http://localhost/NWT2015Tim14/index.php/api/objekat_has_kategorija/<id> brisanje veze sa zadanim id-om
-
-***
