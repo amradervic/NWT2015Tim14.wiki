@@ -63,24 +63,40 @@ DELETE http://localhost/NWT2015Tim14/index.php/api/log/<id> brisanje logiranja s
 ***
 #**OCJENE**
 http://localhost/NWT2015Tim14/index.php/api/ocjene- URI
+
 POST http://localhost/NWT2015Tim14/index.php/api/ocjene dodavanje nove ocjene, potrebni parametri vrijednost, Objekat_idObjekat, Korisnik_idKorisnik
+
 GET http://localhost/NWT2015Tim14/index.php/api/ocjene prikaz svih ocjena
+
 GET http://localhost/NWT2015Tim14/index.php/api/ocjene/<id> prikaz ocjene sa zadanim id-om
+
 DELETE http://localhost/NWT2015Tim14/index.php/api/ocjene/<id> brisanje ocjene sa zadanim id-om
+
 ***
 
 #**PORUKE**
 
 http://localhost/NWT2015Tim14/index.php/api/privatneporuke- URI
+
 POST http://localhost/NWT2015Tim14/index.php/api/privatneporuke dodavanje nove poruke, potrebni parametri poruka, vrijemeSlanja, naslov, Korisnik_idKorisnik, Korisnik_idKorisnik1
+
 GET http://localhost/NWT2015Tim14/index.php/api/privatneporuke prikaz svih poruka
+
 GET http://localhost/NWT2015Tim14/index.php/api/privatneporuke/<id> prikaz poruke sa zadanim id-om
+
 DELETE http://localhost/NWT2015Tim14/index.php/api/privatneporuke/<id> brisanje poruke sa zadanim id-om
+
 ***
 #**RECENZIJE**
+
 http://localhost/NWT2015Tim14/index.php/api/recenzije- URI
+
 POST http://localhost/NWT2015Tim14/index.php/api/recenzije dodavanje nove recenzije, potrebni parametri opis, datumObjave, Objekat_idObjekat, Korisnik_idKorisnik
+
 GET http://localhost/NWT2015Tim14/index.php/api/recenzije prikaz svih recenzija
+
 GET http://localhost/NWT2015Tim14/index.php/api/recenzije/<id> prikaz recenzije sa zadanim id-om
+
 DELETE http://localhost/NWT2015Tim14/index.php/api/recenzije/<id> brisanje recenzije sa zadanim id-om
+
 ***
