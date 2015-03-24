@@ -41,3 +41,10 @@ GET http://localhost/NWT2015Tim14/index.php/api/log/<id> prikaz logiranja sa zad
 DELETE http://localhost/NWT2015Tim14/index.php/api/log/<id> brisanje logiranja sa zadanim id-om
 
 ***
+**OCJENE**
+http://localhost/NWT2015Tim14/index.php/api/ocjene- URI
+POST http://localhost/NWT2015Tim14/index.php/api/ocjene dodavanje nove ocjene, potrebni parametri vrijednost, Objekat_idObjekat, Korisnik_idKorisnik
+GET http://localhost/NWT2015Tim14/index.php/api/ocjene prikaz svih ocjena
+GET http://localhost/NWT2015Tim14/index.php/api/ocjene/<id> prikaz ocjene sa zadanim id-om
+DELETE http://localhost/NWT2015Tim14/index.php/api/ocjene/<id> brisanje ocjene sa zadanim id-om
+***
